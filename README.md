@@ -1,6 +1,6 @@
 # Simple Java Swing Greeter
 
-A very basic Java Swing GUI application that greets the user by name.
+A Java Swing GUI application that greets the user by name.
 
 This project demonstrates:
 - Creating a JFrame window
